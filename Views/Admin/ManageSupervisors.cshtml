@@ -1,0 +1,66 @@
+﻿@model List<InternManagementSystem.Models.Supervisor>
+
+@{
+    ViewData["Title"] = "Manage Supervisors";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-primary">👨‍🏫 Manage Supervisors</h2>
+        <a asp-action="AddSupervisor" class="btn btn-outline-primary">
+            ➕ Add New Supervisor
+        </a>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-warning text-center">
+            ⚠️ No supervisors found.
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive shadow-sm">
+            <table class="table table-bordered table-hover align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Full Name</th>
+                        <th>Department</th>
+                        <th>Experience (Years)</th>
+                        <th>Status</th>
+                        <th class="text-center">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var supervisor in Model)
+                    {
+                        <tr>
+                            <td>@supervisor.FullName</td>
+                            <td>@supervisor.Department</td>
+                            <td>@supervisor.ExperienceYears</td>
+                            <td>
+                                @if (supervisor.IsActive)
+                                {
+                                    <span class="badge bg-success">Active</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger">Inactive</span>
+                                }
+                            </td>
+                            <td class="text-center">
+                                <a asp-action="DeleteSupervisor"
+                                   asp-route-id="@supervisor.Id"
+                                   class="btn btn-sm btn-outline-danger"
+                                   onclick="return confirm('Are you sure you want to delete this supervisor?');">
+                                    🗑️ Delete
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

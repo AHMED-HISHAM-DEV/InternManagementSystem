@@ -1,0 +1,66 @@
+﻿@model List<InternManagementSystem.Models.AdminTask>
+
+@{
+    ViewData["Title"] = "My Admin Tasks";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="text-primary mb-4">🗂️ Admin Tasks Assigned to You</h2>
+
+    @if (Model.Count == 0)
+    {
+        <div class="alert alert-info">No tasks assigned to you yet.</div>
+    }
+    else
+    {
+        <table class="table table-bordered table-hover">
+            <thead class="table-light">
+                <tr>
+                    <th>Title</th>
+                    <th>Description</th>
+                    <th>Assigned At</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var task in Model)
+                {
+                    <tr>
+                        <td>@task.Title</td>
+                        <td>@task.Description</td>
+                        <td>@task.AssignedAt.ToString("yyyy-MM-dd HH:mm")</td>
+                        <td>
+                            @if (task.IsCompleted)
+                            {
+                                <span class="text-success fw-bold">✅ Completed</span>
+                    
+                                <br />
+                                <small class="text-muted">@task.CompletedAt?.ToString("g")</small>
+                            }
+                            else
+                            {
+                                <span class="text-danger fw-bold">❌ Pending</span>
+                            }
+                        </td>
+                        <td>
+                            @if (!task.IsCompleted)
+                            {
+                                <form asp-action="MarkTaskCompleted" method="post" asp-controller="Supervisors">
+                                    <input type="hidden" name="taskId" value="@task.Id" />
+                                    <button type="submit" class="btn btn-sm btn-success">Mark as Completed</button>
+                                </form>
+
+                            }
+                            else
+                            {
+                                <span class="text-muted">Done</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>

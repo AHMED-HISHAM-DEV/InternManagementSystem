@@ -1,0 +1,33 @@
+﻿@using InternManagementSystem.ViewModels
+@model List<SupervisorRatingInternViewModel>
+
+@{
+    ViewData["Title"] = "All Ratings";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">All Intern Ratings</h2>
+    <table class="table table-bordered table-striped shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Intern</th>
+                <th>Supervisor</th>
+                <th>Rating</th>
+                <th>Comment</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Intern?.FullName</td>
+                    <td>@item.Supervisor?.FullName</td>
+                    <td>@item.Rating</td>
+                    <td>@item.Comment</td>
+                    <td>@item.RatingDate.ToString("dd MMM yyyy")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

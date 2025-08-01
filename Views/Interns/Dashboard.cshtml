@@ -1,0 +1,159 @@
+﻿@using InternManagementSystem.Models
+@using InternManagementSystem.ViewModels
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Intern Dashboard";
+}
+
+<!-- ✅ CSS Styling -->
+<style>
+    .intern-section {
+        padding: 60px 0;
+    }
+
+    .intern-card {
+        background: #ffffff;
+        border: none;
+        border-radius: 16px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        animation: fadeInUp 0.7s ease-out forwards;
+        opacity: 0;
+    }
+
+        .intern-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+        }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .delay-1 {
+        animation-delay: 0.2s;
+    }
+
+    .delay-2 {
+        animation-delay: 0.4s;
+    }
+
+    .delay-3 {
+        animation-delay: 0.6s;
+    }
+
+    .intern-icon {
+        font-size: 42px;
+        margin-bottom: 15px;
+        color: #0d6efd;
+    }
+
+    .intern-card h5 {
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .btn-block {
+        width: 100%;
+    }
+
+    .task-list li {
+        background: #f1f3f5;
+        border-radius: 10px;
+        padding: 15px 20px;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .no-tasks {
+        font-size: 1.1rem;
+        color: #6c757d;
+        font-style: italic;
+    }
+</style>
+
+<!-- ✅ Page Content -->
+<div class="container intern-section">
+    <h2 class="text-center text-primary fw-bold mb-5">🚀 Welcome Intern!</h2>
+
+    <!-- 🧩 Tasks to Submit -->
+    <div class="mb-5">
+        <h4 class="text-secondary mb-4">📌 Tasks to Submit</h4>
+
+        @if (((List<TaskModel>)ViewBag.UnsubmittedTasks).Any())
+        {
+            <ul class="list-unstyled task-list">
+                @foreach (var task in (List<TaskModel>)ViewBag.UnsubmittedTasks)
+                {
+                    <li>
+                        <span><i class="bi bi-check-circle-fill text-success me-2"></i>@task.Title</span>
+                        <a asp-controller="Tasks" asp-action="Submit" asp-route-id="@task.Id" class="btn btn-success btn-sm">Submit</a>
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p class="no-tasks text-center">✔️ You have no pending tasks to submit.</p>
+        }
+    </div>
+
+    <!-- 🔧 Functional Cards -->
+    <div class="row g-4">
+        <!-- 💬 Task Comments -->
+        <div class="col-md-4">
+            <div class="card intern-card p-4 text-center delay-1">
+                <div class="intern-icon">💬</div>
+                <h5>Task Comments</h5>
+                <p class="text-muted">Give feedback or ask questions about tasks.</p>
+                <a asp-controller="Tasks" asp-action="Comment" class="btn btn-info btn-block mb-2">✏️ Add Comment</a>
+                <a asp-controller="Interns" asp-action="MyComments" class="btn btn-outline-info btn-block">💬 View My Comments</a>
+            </div>
+        </div>
+
+        <!-- 📅 Attendance -->
+        <div class="col-md-4">
+            <div class="card intern-card p-4 text-center delay-2">
+                <div class="intern-icon">📅</div>
+                <h5>Attendance</h5>
+                <p class="text-muted">Mark today's attendance or explain absence.</p>
+                <a asp-controller="Attendance" asp-action="Mark" class="btn btn-success btn-block">✍️ Mark Attendance</a>
+            </div>
+        </div>
+
+        <!-- 📥 Submissions -->
+        <div class="col-md-4">
+            <div class="card intern-card p-4 text-center delay-3">
+                <div class="intern-icon">📥</div>
+                <h5>Submitted Tasks</h5>
+                <p class="text-muted">View your submitted tasks and statuses.</p>
+                <a asp-controller="Tasks" asp-action="SubmittedList" class="btn btn-outline-primary btn-block">📄 View Submissions</a>
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="card intern-card p-4 text-center delay-3">
+                <div class="intern-icon">📥</div>
+                <h5>Rating</h5>
+                <p class="text-muted">Rating Your Supervisor Now!</p>
+                <a asp-controller="Rating"
+                   asp-action="Rate"
+                   asp-route-InternId="@Model.Id"
+                   class="btn btn-outline-primary btn-block">
+                    📄 Rate
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

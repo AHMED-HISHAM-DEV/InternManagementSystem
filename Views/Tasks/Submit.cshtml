@@ -1,0 +1,26 @@
+﻿@model InternManagementSystem.ViewModels.SubmitTaskViewModel
+
+@{
+    ViewData["Title"] = "Submit Task";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center text-primary mb-4">📝 Submit your Notion link for the task</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <form asp-action="Submit" method="post">
+                <input type="hidden" asp-for="TaskId" />
+
+                <div class="form-group mb-3">
+                    <label asp-for="SubmissionUrl" class="control-label">🔗 Notion Link</label>
+                    <input asp-for="SubmissionUrl" class="form-control" placeholder="Paste your Notion link here..." />
+                    <span asp-validation-for="SubmissionUrl" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100">✅ Submit</button>
+            </form>
+        </div>
+    </div>
+</div>

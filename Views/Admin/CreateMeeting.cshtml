@@ -1,0 +1,60 @@
+﻿@model InternManagementSystem.Models.Meeting
+
+@{
+    ViewData["Title"] = "Create Meeting";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h2 class="text-center text-primary mb-4">📅 Create New Meeting</h2>
+
+                    <form asp-action="CreateMeeting" method="post">
+                        <div class="mb-3">
+                            <label asp-for="Title" class="form-label">Title</label>
+                            <input asp-for="Title" class="form-control" placeholder="e.g. Weekly Review" />
+                            <span asp-validation-for="Title" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Description" class="form-label">Description</label>
+                            <textarea asp-for="Description" class="form-control" rows="4" placeholder="Meeting purpose, agenda..."></textarea>
+                            <span asp-validation-for="Description" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="ScheduledAt" class="form-label">Scheduled At</label>
+                            <input asp-for="ScheduledAt" type="datetime-local" class="form-control" />
+                            <span asp-validation-for="ScheduledAt" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Location" class="form-label">Location</label>
+                            <input asp-for="Location" class="form-control" placeholder="e.g. Zoom, Room A1..." />
+                            <span asp-validation-for="Location" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="SupervisorId" class="form-label">Assign to Supervisor</label>
+                            <select asp-for="SupervisorId" asp-items="ViewBag.Supervisors" class="form-select">
+                                <option value="">-- Select Supervisor --</option>
+                            </select>
+                            <span asp-validation-for="SupervisorId" class="text-danger"></span>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success">✅ Create Meeting</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

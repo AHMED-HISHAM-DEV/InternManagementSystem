@@ -1,0 +1,51 @@
+﻿@model List<InternManagementSystem.Models.SavedReport>
+
+@{
+    ViewData["Title"] = "Saved Attendance Reports";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-sm border-0">
+        <div class="card-body">
+            <h2 class="text-center text-primary mb-4">📁 Saved Attendance Reports</h2>
+
+            @if (!Model.Any())
+            {
+                <div class="alert alert-info text-center">
+                    ℹ️ No saved reports available.
+                </div>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr class="text-center">
+                                <th scope="col">📄 Report Name</th>
+                                <th scope="col">🕒 Generated At</th>
+                                <th scope="col">⬇️ Download</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var report in Model)
+                            {
+                                <tr>
+                                    <td>@report.FileName</td>
+                                    <td>@report.GeneratedAt.ToString("yyyy-MM-dd HH:mm")</td>
+                                    <td>
+                                        <a class="btn btn-sm btn-outline-success"
+                                           href="@Url.Content("~/SavedReports/" + report.FileName)"
+                                           download>
+                                            Download ⬇️
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+    </div>
+</div>

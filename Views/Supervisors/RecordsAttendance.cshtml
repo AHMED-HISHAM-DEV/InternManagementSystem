@@ -1,0 +1,86 @@
+﻿@model List<InternManagementSystem.Models.Intern>
+
+@{
+    ViewData["Title"] = "Absence Record";
+}
+
+<h2 class="mb-4">📅 Interns' Attendance & Absence Record</h2>
+
+<form method="get" class="row g-3 mb-4">
+    <div class="col-md-3">
+        <input type="text" name="name" class="form-control" placeholder="🔍 Search by name..." value="@Context.Request.Query["name"]" />
+    </div>
+
+    <div class="col-md-3">
+        <input type="date" name="date" class="form-control" value="@Context.Request.Query["date"]" />
+    </div>
+
+    <div class="col-md-3 d-flex">
+        <select name="comparison" class="form-select me-1">
+            <option value="">-- Filter --</option>
+            <option value="lt" selected="@(Context.Request.Query["comparison"] == "lt")">Less than</option>
+            <option value="eq" selected="@(Context.Request.Query["comparison"] == "eq")">Equal to</option>
+            <option value="gt" selected="@(Context.Request.Query["comparison"] == "gt")">Greater than</option>
+        </select>
+        <input type="number" name="absenceCount" class="form-control" placeholder="Absence count" value="@Context.Request.Query["absenceCount"]" />
+    </div>
+
+    <div class="col-md-3">
+        <button type="submit" class="btn btn-primary w-100">🔍 Filter</button>
+    </div>
+</form>
+
+<div class="mb-3 d-flex gap-2">
+    <form asp-action="ExportAttendanceToExcel" method="post">
+        <button type="submit" class="btn btn-success">📤 Export Absence Report</button>
+    </form>
+
+    <a asp-controller="Supervisors" asp-action="ExportPresenceToExcel" class="btn btn-primary">
+        📥 Export Presence Report
+    </a>
+
+    <form asp-controller="Supervisors" asp-action="ExportFullAttendanceReport" method="post">
+        <button type="submit" class="btn btn-dark">
+            📄 Export Full Attendance Report
+        </button>
+    </form>
+</div>
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark text-center">
+        <tr>
+            <th>👤 Name</th>
+            <th>📚 Major</th>
+            <th>❌ Absence Count</th>
+            <th>📝 Last Absence Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var intern in Model)
+        {
+            var absences = intern.AttendanceRecords?
+            .Where(r => !r.IsPresent)
+            .OrderByDescending(r => r.Date)
+            .ToList();
+
+            var absenceCount = absences?.Count ?? 0;
+            var lastAbsence = absences?.FirstOrDefault();
+
+            <tr>
+                <td>@intern.FullName</td>
+                <td>@intern.Major</td>
+                <td class="text-center">@absenceCount</td>
+                <td>
+                    @if (lastAbsence != null)
+                    {
+                        <small class="text-muted">🕒 @lastAbsence.Date.ToString("f")</small>
+                    }
+                    else
+                    {
+                        <em class="text-muted">No absence records</em>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

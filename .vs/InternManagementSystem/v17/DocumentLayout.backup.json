@@ -1,0 +1,564 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\tasks\\comment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\tasks\\comment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\supervisors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\supervisors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\rating\\viewratings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\rating\\viewratings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\rating\\viewallratings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\rating\\viewallratings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\viewmodels\\editinternviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:viewmodels\\editinternviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\admin\\managesupervisors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\admin\\managesupervisors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\tasksubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\tasksubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\supervisortask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\supervisortask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\savedreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\savedreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\intern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\intern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\attendancerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\attendancerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\admintask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\admintask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\supervisorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\supervisorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\ratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\ratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\internscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\internscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\views\\interns\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:views\\interns\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|e:\\elsewedy internship\\presentationinternmanagementsystem\\internmanagementsystem\\internmanagementsystem\\internmanagementsystem\\migrations\\20250730185338_up1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC04EAC-CB31-4808-8F36-E08D59F4B54D}|InternManagementSystem.csproj|solutionrelative:migrations\\20250730185338_up1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwCwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:41:40.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Comment.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Tasks\\Comment.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tasks\\Comment.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Tasks\\Comment.cshtml",
+              "RelativeToolTip": "Views\\Tasks\\Comment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T07:41:15.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditInternViewModel.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\ViewModels\\EditInternViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EditInternViewModel.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\ViewModels\\EditInternViewModel.cs",
+              "RelativeToolTip": "ViewModels\\EditInternViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:40:14.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageSupervisors.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Admin\\ManageSupervisors.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ManageSupervisors.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Admin\\ManageSupervisors.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ManageSupervisors.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T07:39:46.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Login\\Index.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAAAIwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T19:18:06.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ViewAllRatings.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Rating\\ViewAllRatings.cshtml",
+              "RelativeDocumentMoniker": "Views\\Rating\\ViewAllRatings.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Rating\\ViewAllRatings.cshtml",
+              "RelativeToolTip": "Views\\Rating\\ViewAllRatings.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T18:36:58.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewRatings.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Rating\\ViewRatings.cshtml",
+              "RelativeDocumentMoniker": "Views\\Rating\\ViewRatings.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Rating\\ViewRatings.cshtml",
+              "RelativeToolTip": "Views\\Rating\\ViewRatings.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T18:37:59.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-30T18:52:30.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:39:10.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Supervisors\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Supervisors\\Index.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Supervisors\\Index.cshtml",
+              "RelativeToolTip": "Views\\Supervisors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T19:41:55.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskSubmission.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\TaskSubmission.cs",
+              "RelativeDocumentMoniker": "Models\\TaskSubmission.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\TaskSubmission.cs",
+              "RelativeToolTip": "Models\\TaskSubmission.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:38:59.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskModel.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\TaskModel.cs",
+              "RelativeDocumentMoniker": "Models\\TaskModel.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\TaskModel.cs",
+              "RelativeToolTip": "Models\\TaskModel.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:38:47.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SupervisorTask.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\SupervisorTask.cs",
+              "RelativeDocumentMoniker": "Models\\SupervisorTask.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\SupervisorTask.cs",
+              "RelativeToolTip": "Models\\SupervisorTask.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:38:24.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SavedReport.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\SavedReport.cs",
+              "RelativeDocumentMoniker": "Models\\SavedReport.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\SavedReport.cs",
+              "RelativeToolTip": "Models\\SavedReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:38:17.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Intern.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\Intern.cs",
+              "RelativeDocumentMoniker": "Models\\Intern.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\Intern.cs",
+              "RelativeToolTip": "Models\\Intern.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:26:23.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AttendanceRecord.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\AttendanceRecord.cs",
+              "RelativeDocumentMoniker": "Models\\AttendanceRecord.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\AttendanceRecord.cs",
+              "RelativeToolTip": "Models\\AttendanceRecord.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:26:13.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAmwPgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T18:33:58.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:26:22.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminTask.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\AdminTask.cs",
+              "RelativeDocumentMoniker": "Models\\AdminTask.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\AdminTask.cs",
+              "RelativeToolTip": "Models\\AdminTask.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:26:04.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Models\\Admin.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Models\\Admin.cs",
+              "RelativeToolTip": "Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:25:59.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAuwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:25:08.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SupervisorsController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\SupervisorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SupervisorsController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\SupervisorsController.cs",
+              "RelativeToolTip": "Controllers\\SupervisorsController.cs",
+              "ViewState": "AgIAAIMBAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:24:48.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MeetingsController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\MeetingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MeetingsController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\MeetingsController.cs",
+              "RelativeToolTip": "Controllers\\MeetingsController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:24:09.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAUwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:23:30.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InternsController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\InternsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InternsController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\InternsController.cs",
+              "RelativeToolTip": "Controllers\\InternsController.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAAALkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:21:23.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AttendanceController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:19:48.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAGMBAAAAAAAAAAAkwB4BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:19:06.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RatingController.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\RatingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RatingController.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Controllers\\RatingController.cs",
+              "RelativeToolTip": "Controllers\\RatingController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAADwv3AAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T18:35:25.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Interns\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Interns\\Index.cshtml",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Views\\Interns\\Index.cshtml",
+              "RelativeToolTip": "Views\\Interns\\Index.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAmwG0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T19:27:28.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250730185338_UP1.cs",
+              "DocumentMoniker": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Migrations\\20250730185338_UP1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250730185338_UP1.cs",
+              "ToolTip": "E:\\Elsewedy Internship\\PresentationInternManagementSystem\\InternManagementSystem\\InternManagementSystem\\InternManagementSystem\\Migrations\\20250730185338_UP1.cs",
+              "RelativeToolTip": "Migrations\\20250730185338_UP1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T18:53:38.842Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

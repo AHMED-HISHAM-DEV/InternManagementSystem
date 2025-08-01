@@ -1,0 +1,165 @@
+﻿@{
+    ViewData["Title"] = "Supervisor Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .dashboard-card {
+        transition: all 0.3s ease-in-out;
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+    .card-icon {
+        font-size: 2.4rem;
+        margin-bottom: 12px;
+    }
+
+    .gradient-primary {
+        background: linear-gradient(135deg, #007bff, #0056b3);
+        color: white;
+    }
+
+    .gradient-info {
+        background: linear-gradient(135deg, #17a2b8, #117a8b);
+        color: white;
+    }
+
+    .gradient-success {
+        background: linear-gradient(135deg, #28a745, #1e7e34);
+        color: white;
+    }
+
+    .gradient-warning {
+        background: linear-gradient(135deg, #ffc107, #d39e00);
+        color: #212529;
+    }
+
+    .gradient-secondary {
+        background: linear-gradient(135deg, #6c757d, #343a40);
+        color: white;
+    }
+
+    .gradient-dark {
+        background: linear-gradient(135deg, #343a40, #000000);
+        color: white;
+    }
+
+    .dashboard-card .btn {
+        border-radius: 30px;
+        font-weight: 600;
+    }
+
+    .section-title {
+        font-weight: bold;
+        font-size: 1.8rem;
+        margin-bottom: 40px;
+        text-align: center;
+        color: #0d6efd;
+    }
+
+    @@media (max-width: 575px) {
+        .card-icon
+
+    {
+        font-size: 2rem;
+    }
+
+    }
+</style>
+
+<div class="container py-5">
+    <h2 class="section-title">👨‍💼 Supervisor Dashboard</h2>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <!-- Assign Task to Intern -->
+        <div class="col">
+            <div class="card dashboard-card gradient-primary h-100">
+                <div class="card-body text-center">
+                    <div class="card-icon">➕</div>
+                    <h5 class="card-title">Assign Task to Intern</h5>
+                    <p class="card-text">Create and assign new tasks to interns.</p>
+                    <a asp-controller="Supervisors" asp-action="AssignTask" class="btn btn-light w-100 mt-2">Go</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- View Assigned Tasks -->
+        <div class="col">
+            <div class="card dashboard-card gradient-info h-100">
+                <div class="card-body text-center">
+                    <div class="card-icon">📋</div>
+                    <h5 class="card-title">View Assigned Tasks</h5>
+                    <p class="card-text">Check tasks assigned to interns.</p>
+                    <a asp-controller="Supervisors" asp-action="AssignedTasks" class="btn btn-light w-100 mt-2">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Task Submissions -->
+        <div class="col">
+            <div class="card dashboard-card gradient-success h-100">
+                <div class="card-body text-center">
+                    <div class="card-icon">📥</div>
+                    <h5 class="card-title">Task Submissions</h5>
+                    <p class="card-text">Review submissions from interns.</p>
+                    <a asp-controller="Supervisors" asp-action="SubmissionsOverview" class="btn btn-light w-100 mt-2">Check</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Intern Comments -->
+        <div class="col">
+            <div class="card dashboard-card gradient-warning h-100">
+                <div class="card-body text-center">
+                    <div class="card-icon">💬</div>
+                    <h5 class="card-title">Intern Comments</h5>
+                    <p class="card-text">See feedback or comments from interns.</p>
+                    <a asp-controller="Supervisors" asp-action="Comments" class="btn btn-dark w-100 mt-2">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Admin Assigned Tasks -->
+        <div class="col">
+            <div class="card dashboard-card gradient-secondary h-100">
+                <div class="card-body text-center">
+                    <div class="card-icon">🗂</div>
+                    <h5 class="card-title">Admin Tasks</h5>
+                    <p class="card-text">Tasks assigned to you by Admin.</p>
+                    <a asp-controller="Supervisors" asp-action="MyAssignedAdminTasks" class="btn btn-light w-100 mt-2">Check</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- My Meetings -->
+        <div class="col">
+            <div class="card dashboard-card gradient-dark h-100">
+                <div class="card-body text-center">
+                    <div class="card-icon">📅</div>
+                    <h5 class="card-title">My Meetings</h5>
+                    <p class="card-text">Meetings assigned for you and responses.</p>
+                    <a asp-controller="Meetings" asp-action="MyMeetings" class="btn btn-light w-100 mt-2">View</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Intern Ratings -->
+        <div class="col">
+            <div class="card dashboard-card gradient-dark h-100">
+                <div class="card-body text-center">
+                    <div class="card-icon">⭐</div>
+                    <h5 class="card-title">Interns Rates</h5>
+                    <p class="card-text">View your rating from interns.</p>
+                    <a asp-controller="Rating" asp-action="ViewRatings" asp-route-superId="@Model.Id" class="btn btn-light w-100 mt-2">View</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,145 @@
+﻿@model AssignTaskViewModel
+
+@{
+    ViewData["Title"] = "Assign Task";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .card-task {
+        background: #fff;
+        border-radius: 16px;
+        padding: 30px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+        animation: slideIn 0.6s ease-out;
+        transition: all 0.3s ease-in-out;
+    }
+
+        .card-task:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+   @@keyframes slideIn {
+        from
+
+    {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    }
+
+    .selected-intern {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 6px 12px;
+        margin-bottom: 6px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        background-color: #f8f9fa;
+    }
+
+        .selected-intern .remove-btn {
+            border: none;
+            background: none;
+            color: red;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+</style>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card-task">
+                <h3 class="text-primary text-center mb-4">🧠 Assign Task to Intern</h3>
+
+                <form asp-action="AssignTask" method="post">
+                    <div class="row mb-4">
+                        <!-- All Interns -->
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">👥 All Interns</label>
+                            <select class="form-select" id="internSelect" onchange="addIntern(this)">
+                                <option disabled selected value="">-- Choose Intern --</option>
+                                @foreach (var intern in Model.Interns)
+                                {
+                                    <option value="@intern.Id">@intern.FullName</option>
+                                }
+                            </select>
+                        </div>
+
+                        <!-- Selected Interns -->
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">✅ Selected Interns</label>
+                            <div id="selectedInternsList" class="border p-2 rounded" style="min-height: 140px;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Hidden Inputs -->
+                    <div id="hiddenInputs"></div>
+
+                    <!-- Task Title -->
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold">📝 Task Title</label>
+                        <input asp-for="TaskTitle" class="form-control" placeholder="e.g. Build report page or fix UI bugs..." />
+                        <span asp-validation-for="TaskTitle" class="text-danger small"></span>
+                    </div>
+
+                    <!-- Submit -->
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-success px-4 py-2">🚀 Assign Task</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function addIntern(selectElement) {
+            const internId = selectElement.value;
+            const internName = selectElement.options[selectElement.selectedIndex].text;
+
+            if (!internId || document.getElementById("intern_" + internId)) return;
+
+            // ✅ إنشاء العنصر الظاهر
+            const internDiv = document.createElement("div");
+            internDiv.className = "selected-intern";
+            internDiv.id = "intern_" + internId;
+
+            const nameSpan = document.createElement("span");
+            nameSpan.textContent = internName;
+
+            const removeBtn = document.createElement("button");
+            removeBtn.type = "button";
+            removeBtn.className = "remove-btn";
+            removeBtn.innerHTML = "&times;";
+            removeBtn.onclick = function () {
+                document.getElementById("intern_" + internId).remove();
+                document.getElementById("input_" + internId).remove();
+            };
+
+            internDiv.appendChild(nameSpan);
+            internDiv.appendChild(removeBtn);
+            document.getElementById("selectedInternsList").appendChild(internDiv);
+
+            // ✅ إنشاء input مخفي
+            const hiddenInput = document.createElement("input");
+            hiddenInput.type = "hidden";
+            hiddenInput.name = "InternIds";
+            hiddenInput.value = internId;
+            hiddenInput.id = "input_" + internId;
+
+            document.getElementById("hiddenInputs").appendChild(hiddenInput);
+        }
+    </script>
+}

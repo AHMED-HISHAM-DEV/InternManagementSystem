@@ -1,0 +1,52 @@
+﻿@model List<InternManagementSystem.Models.TaskSubmission>
+
+@{
+    ViewData["Title"] = "📄 My Task Submissions";
+}
+
+<h2>📄 My Submitted Tasks</h2>
+
+@if (Model.Count == 0)
+{
+    <div class="alert alert-info">⏳ You haven’t submitted any tasks yet.</div>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>📌 Title</th>
+                <th>🔗 Link</th>
+                <th>📅 Submitted At</th>
+                <th>⭐ Evaluation</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var submission in Model)
+            {
+                <tr>
+                    <td>
+                        @submission.Task.Title ?? "N/A"
+                    </td>
+                    <td>
+                        <a href="@submission.SubmissionUrl" target="_blank">🔗 View</a>
+                    </td>
+                    <td>@submission.SubmittedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                    <td>
+                        @if (submission.Rating.HasValue)
+                        {
+                            <span>⭐ @submission.Rating.Value / 5</span>
+                
+                            <br />
+                            <small>@submission.EvaluationComment</small>
+                        }
+                        else
+                        {
+                            <span class="text-muted">⏳ Not yet rated</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

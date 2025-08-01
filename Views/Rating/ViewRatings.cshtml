@@ -1,0 +1,26 @@
+﻿@using InternManagementSystem.ViewModels
+@model SupervisorRatingInternViewModel
+
+<div class="card mt-4 shadow">
+    <div class="card-header bg-primary text-white">
+        <h4>Intern Rating</h4>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Intern</dt>
+            <dd class="col-sm-9">@Model.Intern?.FullName</dd>
+
+            <dt class="col-sm-3">Supervisor</dt>
+            <dd class="col-sm-9">@Model.Supervisor?.FullName</dd>
+
+            <dt class="col-sm-3">Rating</dt>
+            <dd class="col-sm-9">@Model.Rating</dd>
+
+            <dt class="col-sm-3">Comment</dt>
+            <dd class="col-sm-9">@Model.Comment</dd>
+
+            <dt class="col-sm-3">Date</dt>
+            <dd class="col-sm-9">@Model.RatingDate.ToString("dd MMM yyyy")</dd>
+        </dl>
+    </div>
+</div>

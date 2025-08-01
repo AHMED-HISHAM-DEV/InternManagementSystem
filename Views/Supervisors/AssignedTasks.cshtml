@@ -1,0 +1,91 @@
+﻿@model List<Intern>
+
+@{
+    ViewData["Title"] = "Assigned Tasks";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .intern-card {
+        background-color: #fff;
+        border-radius: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        padding: 20px;
+        margin-bottom: 25px;
+        transition: 0.3s;
+        animation: fadeSlide 0.6s ease-in-out;
+    }
+
+        .intern-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+    @@keyframes fadeSlide {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-primary text-center">📋 Assigned Tasks to Interns</h2>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+    }
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+    }
+
+    <!-- 🔍 Search -->
+    <form asp-action="AssignedTasks" method="get" class="mb-4 d-flex justify-content-center">
+        <div class="input-group w-50">
+            <input type="text" name="search" class="form-control" placeholder="🔍 Search by intern name" value="@ViewBag.Search" />
+            <button type="submit" class="btn btn-outline-primary">Search</button>
+        </div>
+    </form>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center">No interns found.</div>
+    }
+    else
+    {
+        foreach (var intern in Model)
+        {
+            <div class="intern-card">
+                <h5 class="text-primary mb-3">👨‍🎓 @intern.FullName</h5>
+
+                @if (intern.Tasks.Any())
+                {
+                    <ul class="list-group list-group-flush">
+                        @foreach (var task in intern.Tasks)
+                        {
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <span>📝 @task.Title</span>
+                                <form asp-controller="Supervisors" asp-action="UnassignTask" method="post" class="d-inline">
+                                    <input type="hidden" name="internId" value="@intern.Id" />
+                                    <input type="hidden" name="taskId" value="@task.Id" />
+                                    <button type="submit" class="btn btn-sm btn-outline-danger">❌ Unassign</button>
+                                </form>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <span class="text-muted">⚠️ No assigned tasks</span>
+                }
+            </div>
+        }
+    }
+</div>

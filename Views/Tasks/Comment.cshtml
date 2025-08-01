@@ -1,0 +1,68 @@
+﻿@model InternManagementSystem.ViewModels.CommentViewModel
+
+@{
+    ViewData["Title"] = "Add Comment";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .animated-card {
+        animation: fadeInUp 0.7s ease-out forwards;
+        opacity: 0;
+    }
+</style>
+
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow rounded-4 border-0 animated-card">
+                <div class="card-body p-5">
+                    <h2 class="text-center text-primary mb-4">💬 Add Task Comment</h2>
+
+                    @if (TempData["ErrorMessage"] != null)
+                    {
+                        <div class="alert alert-danger text-center">
+                            @TempData["ErrorMessage"]
+                        </div>
+                    }
+
+                    <form asp-action="Comment" method="post">
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">📝 Select Task</label>
+                            <select asp-for="TaskId" asp-items="ViewBag.AvailableTasks" class="form-select"></select>
+                            <span asp-validation-for="TaskId" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold">💭 Your Comment</label>
+                            <textarea asp-for="Content" class="form-control" rows="5" placeholder="Type your thoughts here..."></textarea>
+                            <span asp-validation-for="Content" class="text-danger small"></span>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+                            <button type="submit" class="btn btn-info px-4">✅ Submit Comment</button>
+                            <a asp-controller="Interns" asp-action="Dashboard" class="btn btn-secondary">🔙 Back to Dashboard</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

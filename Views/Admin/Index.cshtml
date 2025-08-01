@@ -1,0 +1,248 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+<style>
+    .dashboard-card {
+        transition: all 0.3s ease;
+        border: none;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        color: white;
+    }
+
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+    .card-icon {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+
+    .gradient-blue {
+        background: linear-gradient(135deg, #007bff, #0056b3);
+    }
+
+    .gradient-green {
+        background: linear-gradient(135deg, #28a745, #1e7e34);
+    }
+
+    .gradient-yellow {
+        background: linear-gradient(135deg, #ffc107, #e0a800);
+        color: #212529;
+    }
+
+    .gradient-cyan {
+        background: linear-gradient(135deg, #17a2b8, #117a8b);
+    }
+
+    .dashboard-actions .card {
+        border-radius: 12px;
+        border: none;
+        transition: all 0.3s ease-in-out;
+        height: 100%;
+    }
+
+        .dashboard-actions .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+        }
+
+    .dashboard-actions a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .intern-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        color: #0d6efd;
+    }
+
+    .btn-block {
+        width: 100%;
+    }
+
+    .section-title {
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    .card-body h5 {
+        font-weight: 600;
+    }
+
+    .rating-btn {
+        display: block;
+        margin: 10px auto 0;
+        width: max-content;
+    }
+</style>
+
+<div class="container py-5">
+    <h2 class="text-center text-primary mb-5 section-title" data-aos="fade-down">🛠️ Admin Dashboard</h2>
+
+    <!-- 🔹 Summary Cards -->
+    <div class="row g-4 mb-5 text-center">
+        <div class="col-md-3" data-aos="fade-up">
+            <div class="card dashboard-card gradient-blue">
+                <div class="card-body">
+                    <div class="card-icon">👨‍🏫</div>
+                    <h5>Supervisors</h5>
+                    <h3>@ViewBag.TotalSupervisors</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="card dashboard-card gradient-green">
+                <div class="card-body">
+                    <div class="card-icon">👨‍🎓</div>
+                    <h5>Interns</h5>
+                    <h3>@ViewBag.TotalInterns</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="card dashboard-card gradient-yellow">
+                <div class="card-body">
+                    <div class="card-icon">📝</div>
+                    <h5>Tasks</h5>
+                    <h3>@ViewBag.TotalTasks</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="card dashboard-card gradient-cyan">
+                <div class="card-body">
+                    <div class="card-icon">📅</div>
+                    <h5>Meetings</h5>
+                    <h3>@ViewBag.TotalMeetings</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🔹 Quick Actions -->
+    <h4 class="mb-4 section-title text-primary text-center" data-aos="fade-right">🚀 Quick Add</h4>
+    <div class="row mb-5">
+        <div class="col-md-6" data-aos="zoom-in">
+            <div class="card text-center p-4 shadow-sm h-100">
+                <div class="intern-icon">👨‍🎓</div>
+                <h5>Add New Intern</h5>
+                <p class="text-muted">Add a new intern to the system.</p>
+                <a asp-controller="Interns" asp-action="Create" class="btn btn-success btn-block">➕ Add New Intern</a>
+            </div>
+        </div>
+
+        <div class="col-md-6" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card text-center p-4 shadow-sm h-100">
+                <div class="intern-icon">👨‍🏫</div>
+                <h5>Add New Supervisor</h5>
+                <p class="text-muted">Add a new supervisor to the system.</p>
+                <a asp-controller="Admin" asp-action="CreateSupervisor" class="btn btn-success btn-block">➕ Add Supervisor</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🔹 Management Section -->
+    <h4 class="mb-4 section-title text-primary text-center" data-aos="fade-left">📊 Management Tools</h4>
+    <div class="row g-4 dashboard-actions">
+        <div class="col-md-4" data-aos="zoom-in">
+            <a href="@Url.Action("ManageInterns", "Admin")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">👨‍🎓</div>
+                        <h5>Manage Interns</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <a href="@Url.Action("ManageSupervisors", "Admin")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">👨‍🏫</div>
+                        <h5>Manage Supervisors</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <a href="@Url.Action("All", "Admin")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">📋</div>
+                        <h5>View All Tasks</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+            <a href="@Url.Action("Assign", "Admin")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">➕</div>
+                        <h5>Assign Task</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+            <a href="@Url.Action("SavedReports", "Admin")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">📁</div>
+                        <h5>Saved Reports</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+            <a href="@Url.Action("CreateMeeting", "Admin")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">🗓️</div>
+                        <h5>Create Meeting</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="600">
+            <a href="@Url.Action("ViewAllMeetings", "Admin")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">📋</div>
+                        <h5>View All Meetings</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="700">
+            <a href="@Url.Action("ViewAllRatings", "Rating")">
+                <div class="card text-center p-4 h-100">
+                    <div class="card-body">
+                        <div class="fs-2 mb-2">⭐</div>
+                        <h5>View Supervisors Ratings</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,56 @@
+﻿@model List<InternManagementSystem.Models.Meeting>
+@{
+    ViewData["Title"] = "📋 All Meetings";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">📋 All Meetings</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">No meetings found.</div>
+    }
+    else
+    {
+        <table class="table table-bordered table-striped">
+            <thead class="table-dark">
+                <tr>
+                    <th>Title</th>
+                    <th>Description</th>
+                    <th>Scheduled At</th>
+                    <th>Location</th>
+                    <th>Supervisor</th>
+                    <th>Status</th>
+                    <th>Rejection Reason</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var meeting in Model)
+                {
+                    <tr>
+                        <td>@meeting.Title</td>
+                        <td>@meeting.Description</td>
+                        <td>@meeting.ScheduledAt.ToString("f")</td>
+                        <td>@(meeting.Location ?? "-")</td>
+                        <td>@meeting.Supervisor?.FullName</td>
+                        <td>
+                            @if (meeting.Status == "Accepted")
+                            {
+                                <span class="badge bg-success">Accepted</span>
+                            }
+                            else if (meeting.Status == "Rejected")
+                            {
+                                <span class="badge bg-danger">Rejected</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">Pending</span>
+                            }
+                        </td>
+                        <td>@(string.IsNullOrEmpty(meeting.RejectionReason) ? "-" : meeting.RejectionReason)</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>

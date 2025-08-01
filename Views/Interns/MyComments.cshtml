@@ -1,0 +1,96 @@
+﻿@model List<TaskComment>
+
+@{
+    ViewData["Title"] = "My Comments";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!-- ✅ تم نقل CSS كله بعد إغلاق بلوك Razor لتفادي تعارض Razor مع CSS -->
+<style>
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .fade-in-card {
+        animation: fadeInUp 0.6s ease-out forwards;
+        opacity: 0;
+    }
+
+        .fade-in-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .fade-in-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .fade-in-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .fade-in-card:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+</style>
+
+
+<div class="container mt-5">
+    <h2 class="text-primary text-center mb-4">💬 Your Task Comments</h2>
+
+    @if (Model.Any())
+    {
+        <div class="row">
+            @for (int i = 0; i < Model.Count; i++)
+            {
+                var comment = Model[i];
+                <div class="col-md-6 mb-4 fade-in-card">
+                    <div class="card border-0 shadow rounded-4 h-100">
+                        <div class="card-body d-flex flex-column justify-content-between">
+                            <div>
+                                <h5 class="card-title text-info fw-bold">📝 Task: @comment.Task?.Title</h5>
+                                <p class="text-muted mb-2">
+                                    <i class="bi bi-clock-history"></i> <strong>Created:</strong>
+                                    @comment.CreatedAt.ToString("dd MMM yyyy - HH:mm")
+                                </p>
+                                <p><strong>Your Comment:</strong></p>
+                                <p class="bg-light p-3 rounded">@comment.Content</p>
+                            </div>
+
+                            @if (!string.IsNullOrEmpty(comment.SupervisorResponse))
+                            {
+                                <div class="alert alert-success mt-3">
+                                    <strong>Supervisor Response:</strong><br />
+                                    @comment.SupervisorResponse
+                                    <br />
+                                    <span class="text-muted fst-italic">
+                                        📅 Responded on: @comment.RespondedAt?.ToString("dd MMM yyyy - HH:mm")
+                                    </span>
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="alert alert-warning mt-3">
+                                    ⏳ Awaiting supervisor response...
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="text-center text-muted fs-5">
+            🙁 You haven't submitted any comments yet.
+        </div>
+    }
+</div>

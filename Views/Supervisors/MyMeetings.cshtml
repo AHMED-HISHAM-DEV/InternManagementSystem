@@ -1,0 +1,93 @@
+﻿@model List<InternManagementSystem.Models.Meeting>
+@{
+    ViewData["Title"] = "📅 My Meetings";
+}
+
+<div class="container mt-5">
+    <h2 class="text-primary mb-4">📅 My Meetings</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">No meetings scheduled yet.</div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle shadow-sm">
+                <thead class="table-dark">
+                    <tr>
+                        <th>📌 Title</th>
+                        <th>📝 Description</th>
+                        <th>🕒 Scheduled At</th>
+                        <th>📍 Location</th>
+                        <th>Status</th>
+                        <th>Rejection Reason</th>
+                        <th>⚙️ Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var meeting in Model)
+                    {
+                        var isPending = meeting.Status == null || meeting.Status == "Pending";
+                        <tr>
+                            <td>@meeting.Title</td>
+                            <td>@meeting.Description</td>
+                            <td>@meeting.ScheduledAt.ToString("f")</td>
+                            <td>@(meeting.Location ?? "-")</td>
+                            <td>
+                                @switch (meeting.Status)
+                                {
+                                    case "Accepted":
+                                        <span class="badge bg-success">Accepted</span>
+                                        break;
+                                    case "Rejected":
+                                        <span class="badge bg-danger">Rejected</span>
+                                        break;
+                                    default:
+                                        <span class="badge bg-warning text-dark">Pending</span>
+                                        break;
+                                }
+                            </td>
+                            <td class="text-muted">@(!string.IsNullOrWhiteSpace(meeting.RejectionReason) ? meeting.RejectionReason : "-")</td>
+                            <td>
+                                @if (isPending)
+                                {
+                                    <div class="d-flex flex-column gap-2">
+                                        <form asp-action="RespondToMeeting" method="post" class="d-inline">
+                                            <input type="hidden" name="meetingId" value="@meeting.Id" />
+                                            <input type="hidden" name="action" value="accept" />
+                                            <button type="submit" class="btn btn-sm btn-outline-success">✅ Accept</button>
+                                        </form>
+
+                                        <button class="btn btn-sm btn-outline-danger"
+                                                data-bs-toggle="collapse"
+                                                data-bs-target="#rejectForm-@meeting.Id"
+                                                aria-expanded="false"
+                                                aria-controls="rejectForm-@meeting.Id">
+                                            ❌ Reject
+                                        </button>
+
+                                        <div class="collapse mt-2" id="rejectForm-@meeting.Id">
+                                            <form asp-action="RespondToMeeting" method="post">
+                                                <input type="hidden" name="meetingId" value="@meeting.Id" />
+                                                <input type="hidden" name="action" value="reject" />
+                                                <div class="input-group">
+                                                    <input type="text" name="reason" class="form-control form-control-sm" placeholder="Reason for rejection" required />
+                                                    <button type="submit" class="btn btn-sm btn-danger">Confirm</button>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <span class="text-muted">No actions available</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

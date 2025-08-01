@@ -1,0 +1,104 @@
+﻿@model List<TaskSubmission>
+
+@{
+    ViewData["Title"] = "Submitted Tasks";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .animated-table {
+        animation: fadeInUp 0.7s ease-in-out;
+    }
+
+    .highlight-cell {
+        background-color: #f1f8ff;
+    }
+
+    .rating-star {
+        font-weight: bold;
+        color: #ffc107;
+    }
+
+    .comment-muted {
+        font-style: italic;
+        color: #888;
+    }
+</style>
+
+
+<div class="container mt-5">
+    <h2 class="text-center text-primary mb-4">📄 Submitted Tasks</h2>
+
+    @if (Model.Any())
+    {
+        <div class="table-responsive shadow rounded-4 animated-table">
+            <table class="table table-hover align-middle table-bordered">
+                <thead class="table-primary text-center">
+                    <tr>
+                        <th>📝 Task Title</th>
+                        <th>🔗 Submission URL</th>
+                        <th>📅 Submitted At</th>
+                        <th>⭐ Rating</th>
+                        <th>💬 Supervisor Comment</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var submission in Model)
+                    {
+                        <tr>
+                            <td class="fw-semibold highlight-cell">@submission.Task?.Title</td>
+
+                            <td>
+                                <a href="@submission.SubmissionUrl" target="_blank" class="btn btn-sm btn-outline-info">
+                                    🌐 View Submission
+                                </a>
+                            </td>
+
+                            <td>@submission.SubmittedAt.ToString("dd MMM yyyy - HH:mm")</td>
+
+                            <td>
+                                @if (submission.Rating.HasValue)
+                                {
+                                    <span class="rating-star">⭐ @submission.Rating.Value / 5</span>
+                                }
+                                else
+                                {
+                                    <span class="comment-muted">Not rated</span>
+                                }
+                            </td>
+
+                            <td>
+                                @if (!string.IsNullOrWhiteSpace(submission.EvaluationComment))
+                                {
+                                    <span>@submission.EvaluationComment</span>
+                                }
+                                else
+                                {
+                                    <span class="comment-muted">No comment</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center shadow-sm mt-4">
+            ⚠️ No submissions found yet.
+        </div>
+    }
+</div>
